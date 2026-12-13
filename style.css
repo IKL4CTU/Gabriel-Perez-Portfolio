@@ -3017,3 +3017,43 @@ button:focus-visible {
         font-size: 0.82rem;
     }
 }
+
+/* Starter website live demo button */
+.pricing-demo-link {
+    display: block;
+    width: fit-content;
+    margin: 16px 0 14px auto;
+    padding: 12px 22px;
+    background-color: #c6a164;
+    color: #101c29;
+    border: 1px solid #c6a164;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.pricing-demo-link:hover {
+    background-color: #dfbd82;
+    color: #101c29;
+    transform: translateY(-2px);
+}
+
+/* Starter website delivery terms */
+.pricing-custom .pricing-delivery-note {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    color: #a9b5c4;
+}
+
+@media (max-width: 768px) {
+    .pricing-demo-link {
+        margin: 16px auto 14px;
+    }
+}
