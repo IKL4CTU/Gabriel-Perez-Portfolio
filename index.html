@@ -64,7 +64,7 @@
 
 
     <!-- External Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 
     <!-- External JavaScript -->
     <script src="script.js" defer></script>
@@ -135,6 +135,41 @@
 </script>
 
 
+    <style>
+        .footer-bottom {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+            align-items: center;
+            gap: 20px;
+        }
+
+        .footer-bottom> :first-child {
+            text-align: left;
+        }
+
+        .footer-bottom>.footer-scripture {
+            text-align: center;
+            justify-self: center;
+        }
+
+        .footer-bottom>.footer-motto {
+            text-align: right;
+            justify-self: end;
+        }
+
+        @media (max-width: 768px) {
+            .footer-bottom {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom> :first-child,
+            .footer-bottom>.footer-scripture,
+            .footer-bottom>.footer-motto {
+                text-align: center;
+                justify-self: center;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -159,9 +194,7 @@
             <!-- ======================================== -->
 
             <a href="#home" class="brand">
-                Gabriel J. Perez<span class="brand-dot">.</span>
-
-
+                GJP Web Design &amp; Development<span class="brand-dot">.</span>
             </a>
 
             <!-- ======================================== -->
@@ -229,44 +262,824 @@
 
     <main id="home">
 
+
         <!-- ======================================== -->
-        <!-- HERO SECTION                            -->
+        <!-- HERO SECTION                             -->
         <!-- ======================================== -->
 
         <section class="hero" aria-labelledby="hero-title">
 
             <div class="hero-container">
 
-                <!-- Introduction -->
+                <!-- ======================================== -->
+                <!-- HERO CONTENT                             -->
+                <!-- ======================================== -->
+
                 <div class="hero-content">
 
                     <p class="hero-eyebrow">
-                        INDEPENDENT WEB DESIGN & DEVELOPMENT
+                        ONE INVESTMENT. IMMEDIATE VALUE. LASTING IMPACT.
                     </p>
 
                     <h1 id="hero-title">
-                        Exceptional websites.
-                        <span>Built for businesses of every size.</span>
+                        Built for your business.
+                        <span>Designed to help you grow.</span>
                     </h1>
 
-                    <p class="hero-description">
-                        Based in Southern California, serving businesses nationwide.
-                        GJP creates professional, affordable websites for small
-                        businesses across all 50 states, combining thoughtful
-                        design with functionality that helps your business grow.
+                    <!-- Primary Value Proposition -->
+
+                    <p class="hero-statement">
+                        Your website should generate business,
+                        not another monthly bill.
                     </p>
 
-                    <!-- Call-to-Action Links -->
+                    <!-- Business Value & Customer Benefits -->
+
+                    <div class="hero-description">
+
+                        <p>
+                            Every potential customer who cannot find your
+                            business online is a missed opportunity.
+                            Give your customers a place to discover your
+                            services, trust your expertise and do business
+                            with you. Attract new customers, establish
+                            credibility and turn online interest into
+                            real business opportunities.
+                        </p>
+
+                        <p>
+                            At GJP, I take the time to understand your
+                            business, your customers and your goals.
+                            I develop professional, customized websites
+                            designed to generate leads, increase sales
+                            and help grow your revenue.
+                        </p>
+
+                        <p>
+                            Stop paying for features you don't need and
+                            monthly subscriptions to website builders
+                            that don't understand your business.
+                            With GJP, you work directly with your developer
+                            to create a website that reflects your brand,
+                            serves your customers and supports your
+                            long-term success.
+                        </p>
+
+                    </div>
+
+                    <!-- Closing Value Statement -->
+
+                    <p class="hero-closing">
+                        Invest in your business,
+                        not another monthly subscription.
+                    </p>
+
+                    <!-- ======================================== -->
+                    <!-- CALL-TO-ACTION BUTTONS                   -->
+                    <!-- ======================================== -->
+
                     <div class="hero-actions">
 
-                        <a href="featured-work.html" class="btn btn-primary">
-                            Explore My Work
+                        <a href="#contact" class="btn btn-primary">
+                            Start Growing Your Business
                             <span aria-hidden="true">&rarr;</span>
                         </a>
 
-                        <a href="#contact" class="btn btn-secondary">
-                            Let's Talk About Your Project
+                        <a href="#gjp-difference" class="btn btn-secondary">
+                            Discover the GJP Difference
                         </a>
+                    </div>
+                </div>
+
+                <!-- ======================================== -->
+                <!-- GJP PERSONAL SYMBOL                      -->
+                <!-- ======================================== -->
+
+                <div class="hero-visual">
+                    <img src="images/gjp-symbol.png" alt="Gabriel J. Perez personal brand symbol" class="hero-symbol">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- THE GJP DIFFERENCE                       -->
+        <!-- ======================================== -->
+        <!-- ======================================== -->
+        <!-- THE COST OF BEING INVISIBLE              -->
+        <!-- ======================================== -->
+
+        <section id="website-value" class="website-value" aria-labelledby="website-value-title">
+
+            <div class="website-value-container">
+
+                <div class="website-value-intro">
+
+                    <p class="section-eyebrow">
+                        THE COST OF NOT HAVING A WEBSITE
+                    </p>
+
+                    <h2 id="website-value-title">
+                        How much business are you
+                        <span>missing?</span>
+                    </h2>
+
+                    <p>
+                        Your potential customers are searching,
+                        comparing and making purchasing decisions
+                        online. Give them a reason to choose
+                        your business.
+                    </p>
+
+                </div>
+
+                <div class="website-value-grid">
+
+                    <article class="website-value-card">
+
+                        <span class="website-value-stat">39%</span>
+
+                        <h3>Lost Business</h3>
+
+                        <p>
+                            Of consumers have chosen not to purchase
+                            from or visit a business because it
+                            did not have a website.
+                        </p>
+
+                    </article>
+
+                    <article class="website-value-card">
+
+                        <span class="website-value-stat">70%</span>
+
+                        <h3>Customer Preference</h3>
+
+                        <p>
+                            Of consumers are more inclined to
+                            become customers of businesses
+                            that have their own website.
+                        </p>
+
+                    </article>
+
+                    <article class="website-value-card">
+
+                        <span class="website-value-stat">41%</span>
+
+                        <h3>Greater Consumer Trust</h3>
+
+                        <p>
+                            Higher perceived trustworthiness
+                            for businesses with a website
+                            compared to those without one.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <p class="website-value-source">
+                    Source: DreamHost 2026 Local Business Trust Index.
+                    Nationwide survey of 1,201 U.S. consumers.
+                </p>
+
+                <div class="website-value-cta">
+
+                    <h3>
+                        Your next customer could already
+                        be looking for you.
+                    </h3>
+
+                    <p>
+                        A professional online presence doesn't
+                        have to cost thousands of dollars.
+                        GJP Starter Websites begin at $750,
+                        without mandatory monthly website-builder
+                        subscriptions.
+                    </p>
+
+                    <a href="#pricing" class="btn btn-primary">
+                        Start Growing Your Business
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="gjp-difference" class="gjp-difference" aria-labelledby="difference-title">
+
+            <div class="difference-container">
+
+                <!-- Section Introduction -->
+
+                <div class="difference-intro">
+
+                    <p class="section-eyebrow">
+                        THE GJP DIFFERENCE
+                    </p>
+
+                    <h2 id="difference-title">
+                        Stop renting your website.
+                        <span>Start investing in your business.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Your business deserves more than a generic
+                        template and another monthly expense.
+                        Invest in a professionally designed website
+                        that reflects your business, supports your
+                        goals and delivers lasting value.
+                    </p>
+
+                </div>
+
+                <!-- GJP Value Propositions -->
+
+                <div class="difference-grid">
+
+                    <article class="difference-card">
+
+                        <span class="difference-number">01</span>
+
+                        <h3>Your Website. Your Ownership.</h3>
+
+                        <p>
+                            A professionally designed website built
+                            around your business, your brand and your
+                            customers. Your website is an investment
+                            in your business, not a mandatory monthly
+                            website-builder subscription.
+                        </p>
+
+                    </article>
+
+                    <article class="difference-card">
+
+                        <span class="difference-number">02</span>
+
+                        <h3>No Mandatory Monthly Subscriptions.</h3>
+
+                        <p>
+                            Stop paying for features you don't need.
+                            With transparent, one-time development
+                            pricing, you can reinvest more of your
+                            money into growing your business.
+                        </p>
+
+                    </article>
+
+                    <article class="difference-card">
+
+                        <span class="difference-number">03</span>
+
+                        <h3>Personalized Service.</h3>
+
+                        <p>
+                            Work directly with your developer.
+                            Real conversations, personalized solutions
+                            and a website designed around the unique
+                            needs and goals of your business.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <!-- ======================================== -->
+                <!-- WEBSITE SAVINGS CALCULATOR               -->
+                <!-- ======================================== -->
+
+                <div id="website-savings" class="savings-section">
+
+                    <div class="savings-intro">
+
+                        <p class="section-eyebrow">
+                            KNOW THE COST. DISCOVER THE VALUE.
+                        </p>
+
+                        <h2>
+                            How much is your website
+                            really costing you?
+                        </h2>
+
+                        <p>
+                            See how much you could save by investing
+                            in a professionally designed GJP website
+                            instead of paying monthly website-builder
+                            subscriptions.
+                        </p>
+
+                    </div>
+
+                    <div class="savings-calculator">
+
+                        <!-- Calculator Controls -->
+
+                        <div class="savings-controls">
+
+                            <h3>Let's calculate your savings.</h3>
+
+                            <!-- Current Provider -->
+
+                            <div class="savings-field">
+
+                                <label for="savings-provider">
+                                    Who is your current website provider?
+                                </label>
+
+                                <select id="savings-provider">
+
+                                    <option value="Squarespace">
+                                        Squarespace
+                                    </option>
+
+                                    <option value="Wix">Wix</option>
+
+                                    <option value="GoDaddy">
+                                        GoDaddy
+                                    </option>
+
+                                    <option value="Webflow">
+                                        Webflow
+                                    </option>
+
+                                    <option value="Weebly">
+                                        Weebly
+                                    </option>
+
+                                    <option value="Shopify">
+                                        Shopify
+                                    </option>
+
+                                    <option value="Other">
+                                        Other
+                                    </option>
+
+                                    <option value="No current website">
+                                        I don't have a website yet
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Monthly Subscription -->
+
+                            <div class="savings-field">
+
+                                <label for="savings-monthly">
+                                    What do you currently pay per month?
+                                </label>
+
+                                <div class="savings-input-wrapper">
+
+                                    <span aria-hidden="true">$</span>
+
+                                    <input type="number" id="savings-monthly" min="0" max="100000" step="0.01"
+                                        value="40">
+
+                                    <span aria-hidden="true">/ month</span>
+
+                                </div>
+
+                                <input type="range" id="savings-monthly-slider" min="0" max="300" step="1" value="40"
+                                    aria-label="Current monthly website cost">
+
+                                <div class="savings-range-labels">
+                                    <span>$0</span>
+                                    <span>$150</span>
+                                    <span>$300</span>
+                                </div>
+
+                            </div>
+
+                            <!-- GJP Development Cost -->
+
+                            <div class="savings-field">
+
+                                <label for="savings-investment">
+                                    One-time GJP website cost
+                                </label>
+
+                                <div class="savings-input-wrapper">
+
+                                    <span aria-hidden="true">$</span>
+
+                                    <input type="number" id="savings-investment" min="0" max="1000000" step="0.01"
+                                        value="750">
+
+                                </div>
+
+                                <small>
+                                    GJP Starter Websites begin at $750.
+                                    Your actual investment depends on
+                                    your project requirements.
+                                </small>
+
+                            </div>
+
+                            <!-- Yearly Domain Cost -->
+
+                            <div class="savings-field">
+
+                                <label for="savings-domain">
+                                    Your yearly domain cost
+                                </label>
+
+                                <div class="savings-input-wrapper">
+
+                                    <span aria-hidden="true">$</span>
+
+                                    <input type="number" id="savings-domain" min="0" max="100000" step="0.01"
+                                        value="20">
+
+                                    <span aria-hidden="true">/ year</span>
+
+                                </div>
+
+                                <small>
+                                    Your first year is included for
+                                    eligible domains priced under $20.
+                                    Renewal prices may vary.
+                                </small>
+
+                            </div>
+
+                            <!-- Comparison Period -->
+
+                            <div class="savings-field">
+
+                                <div class="savings-label-row">
+
+                                    <label for="savings-years">
+                                        How many years would you
+                                        like to compare?
+                                    </label>
+
+                                    <output id="savings-years-display" for="savings-years">
+                                        5 years
+                                    </output>
+
+                                </div>
+
+                                <input type="range" id="savings-years" min="1" max="10" step="1" value="5">
+
+                                <div class="savings-range-labels">
+                                    <span>1 year</span>
+                                    <span>5 years</span>
+                                    <span>10 years</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Calculator Results -->
+
+                        <div class="savings-results">
+
+                            <p class="savings-results-eyebrow">
+                                YOUR ESTIMATED WEBSITE EXPENSES
+                            </p>
+
+                            <h3 id="savings-period-title">
+                                Your investment over 5 years
+                            </h3>
+
+                            <!-- Current Website Cost -->
+
+                            <div class="savings-comparison">
+
+                                <div class="savings-comparison-label">
+
+                                    <span id="savings-provider-name">
+                                        Squarespace
+                                    </span>
+
+                                    <strong id="savings-current-total">
+                                        $2,400
+                                    </strong>
+
+                                </div>
+
+                                <div class="savings-bar-track" aria-hidden="true">
+
+                                    <div id="savings-current-bar" class="savings-bar current-bar"></div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- GJP Website Cost -->
+
+                            <div class="savings-comparison">
+
+                                <div class="savings-comparison-label">
+
+                                    <span>GJP Web Design &amp; Development</span>
+
+                                    <strong id="savings-gjp-total">
+                                        $830
+                                    </strong>
+
+                                </div>
+
+                                <div class="savings-bar-track" aria-hidden="true">
+
+                                    <div id="savings-gjp-bar" class="savings-bar gjp-bar"></div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Estimated Savings -->
+
+                            <div class="savings-total" aria-live="polite" aria-atomic="true">
+
+                                <p id="savings-result-label">
+                                    YOUR POTENTIAL SAVINGS
+                                </p>
+
+                                <strong id="savings-result-amount">
+                                    $1,570
+                                </strong>
+
+                                <span id="savings-result-period">
+                                    Over 5 years
+                                </span>
+
+                            </div>
+
+                            <p id="savings-result-message" class="savings-result-message">
+                                That's money you could reinvest
+                                into growing your business.
+                            </p>
+
+                            <a href="#contact" class="btn btn-primary savings-cta">
+                                Start Investing in Your Business
+                                <span aria-hidden="true">&rarr;</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Calculator Disclaimer -->
+
+                    <p class="savings-disclaimer">
+                        Estimates are based on the information you
+                        provide and assume an eligible first-year
+                        domain is included. Additional hosting,
+                        maintenance, domain and third-party service
+                        expenses may apply. Features and services
+                        vary between website providers. Actual
+                        savings are not guaranteed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+<!-- ======================================== -->
+<!-- WEBSITE RETURN ON INVESTMENT CALCULATOR  -->
+<!-- ======================================== -->
+
+<section
+    id="website-roi"
+    class="website-roi"
+    aria-labelledby="website-roi-title">
+
+    <div class="website-roi-container">
+
+        <div class="website-roi-intro">
+
+            <p class="section-eyebrow">
+                THE VALUE OF YOUR INVESTMENT
+            </p>
+
+            <h2 id="website-roi-title">
+                What could five more customers
+                <span>mean for your business?</span>
+            </h2>
+
+            <p>
+                A website should be more than an expense.
+                It should be an investment in the growth
+                of your business. Explore how attracting
+                additional customers could translate into
+                real revenue and long-term financial value.
+            </p>
+
+        </div>
+
+        <div class="website-roi-calculator">
+
+            <!-- CALCULATOR INPUTS -->
+
+            <div class="website-roi-inputs">
+
+                <h3>Your Business. Your Numbers.</h3>
+
+                <p class="website-roi-description">
+                    Adjust the values below to explore
+                    your potential return on investment.
+                </p>
+
+                <div class="website-roi-field">
+
+                    <label for="gjp-roi-investment">
+                        Your website investment
+                    </label>
+
+                    <div class="website-roi-number">
+
+                        <span>$</span>
+
+                        <input
+                            type="number"
+                            id="gjp-roi-investment"
+                            min="0"
+                            max="1000000"
+                            step="50"
+                            value="750">
+
+                    </div>
+
+                </div>
+
+                <div class="website-roi-field">
+
+                    <label for="gjp-roi-customer-value">
+                        Average revenue per customer
+                    </label>
+
+                    <div class="website-roi-number">
+
+                        <span>$</span>
+
+                        <input
+                            type="number"
+                            id="gjp-roi-customer-value"
+                            min="0"
+                            max="1000000"
+                            step="25"
+                            value="350">
+
+                    </div>
+
+                </div>
+
+                <div class="website-roi-field">
+
+                    <div class="website-roi-label-row">
+
+                        <label for="gjp-roi-customers">
+                            Additional customers per month
+                        </label>
+
+                        <output
+                            id="gjp-roi-customers-display"
+                            for="gjp-roi-customers">
+                            5
+                        </output>
+
+                    </div>
+
+                    <input
+                        type="range"
+                        id="gjp-roi-customers"
+                        min="0"
+                        max="50"
+                        step="1"
+                        value="5">
+
+                    <div class="website-roi-range-labels">
+                        <span>0 customers</span>
+                        <span>50 customers</span>
+                    </div>
+
+                </div>
+
+                <div class="website-roi-field">
+
+                    <div class="website-roi-label-row">
+
+                        <label for="gjp-roi-margin">
+                            Estimated profit margin
+                        </label>
+
+                        <output
+                            id="gjp-roi-margin-display"
+                            for="gjp-roi-margin">
+                            60%
+                        </output>
+
+                    </div>
+
+                    <input
+                        type="range"
+                        id="gjp-roi-margin"
+                        min="0"
+                        max="100"
+                        step="5"
+                        value="60">
+
+                    <div class="website-roi-range-labels">
+                        <span>0%</span>
+                        <span>100%</span>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="gjp-roi-reset"
+                    class="website-roi-reset">
+                    Reset Calculator
+                </button>
+
+            </div>
+
+            <!-- CALCULATOR RESULTS -->
+
+            <div class="website-roi-results">
+
+                <p class="website-roi-results-eyebrow">
+                    YOUR POTENTIAL RETURN
+                </p>
+
+                <h3>See What Growth Could Look Like.</h3>
+
+                <div
+                    class="website-roi-results-grid"
+                    aria-live="polite"
+                    aria-atomic="true">
+
+                    <article class="website-roi-result">
+
+                        <p>Additional Monthly Revenue</p>
+
+                        <strong id="gjp-roi-monthly">
+                            $1,750
+                        </strong>
+
+                    </article>
+
+                    <article class="website-roi-result">
+
+                        <p>Additional Annual Revenue</p>
+
+                        <strong id="gjp-roi-annual">
+                            $21,000
+                        </strong>
+
+                    </article>
+
+                    <article class="website-roi-result">
+
+                        <p>First-Year Additional Profit</p>
+
+                        <strong id="gjp-roi-profit">
+                            $11,850
+                        </strong>
+
+                        <small>
+                            After your website investment
+                        </small>
+
+                    </article>
+
+                    <article class="website-roi-result">
+
+                        <p>Customers Needed to Break Even</p>
+
+                        <strong id="gjp-roi-break-even">
+                            4
+                        </strong>
+
+                        <small>
+                            Additional paying customers
+                        </small>
+
+                    </article>
+
+                    <div class="website-roi-recovery">
+
+                        <p>
+                            Estimated Time to Recover
+                            Your Website Investment
+                        </p>
+
+                        <strong id="gjp-roi-recovery">
+                            0.7 months
+                        </strong>
 
                     </div>
 
@@ -274,7 +1087,41 @@
 
             </div>
 
-        </section>
+        </div>
+
+        <p class="website-roi-disclaimer">
+            Calculations are illustrative projections based
+            on the values you provide. Revenue and profit
+            projections assume consistent additional monthly
+            customers and exclude other website-related
+            expenses. Actual results will vary.
+        </p>
+
+        <div class="website-roi-cta">
+
+            <h3>
+                Invest in a website that works
+                for your business.
+            </h3>
+
+            <p>
+                Your next website could be the beginning
+                of your next stage of growth.
+                Discover a website package designed
+                around your business, your customers
+                and your goals.
+            </p>
+
+            <a href="#pricing" class="btn btn-primary">
+                Explore Website Packages
+                <span aria-hidden="true">&rarr;</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
         <!-- Additional homepage sections
          will be developed below. -->
@@ -473,29 +1320,28 @@
 
                 <!-- Pricing Disclaimer -->
                 <div class="pricing-note">
-                    <!-- Pricing Disclaimer -->
-                    <div class="pricing-note">
-                        <h3>Your business. Your needs. Your budget.</h3>
+                    <h3>Your business. Your needs. Your budget.</h3>
 
-                        <p>
-                            I understand that every business has different needs
-                            and budgets. Flexible pricing and discounts are
-                            available, and I'm happy to discuss a solution
-                            that works for your business.
-                        </p>
+                    <p>
+                        I understand that every business has different needs
+                        and budgets. Flexible pricing and discounts are
+                        available, and I'm happy to discuss a solution
+                        that works for your business.
+                    </p>
 
-                        <p>
-                            All prices shown are starting rates, not fixed quotes.
-                            Final pricing depends on project scope, design complexity,
-                            functionality, content requirements, and integrations.
-                            Domain registration, hosting, third-party subscriptions,
-                            and optional ongoing maintenance are quoted separately.
-                        </p>
+                    <p>
+                        All prices shown are starting rates, not fixed quotes.
+                        Final pricing depends on project scope, design complexity,
+                        functionality, content requirements, and integrations.
+                        Domain registration, hosting, third-party subscriptions,
+                        and optional ongoing maintenance are quoted separately.
+                    </p>
 
-                        <p>
-                            Every project starts with a free, no-obligation quote.
-                        </p>
-                    </div>
+                    <p>
+                        Every project starts with a free, no-obligation quote.
+                    </p>
+                </div>
+            </div>
         </section>
 
         <!-- ===================================== -->
@@ -1348,6 +2194,7 @@
 
                 <!-- Section Introduction -->
                 <div class="contact-intro">
+                    <h2 id="contact-title">Let's build something for your business.</h2>
 
                     <p class="contact-description">
                         Whether you're launching a new website,
@@ -1364,8 +2211,8 @@
                     </p>
 
                     <p class="contact-description">
-                        I would also be happy to create a complimentary
-                        website mockup, with absolutely no cost or obligation.
+                        Tell me what you would like to accomplish, and we can explore
+                        the right solution for your business without obligation.
                     </p>
 
                 </div>
@@ -1718,7 +2565,7 @@
                 <div class="footer-bottom">
 
                     <p>
-                        &copy; 2026 Gabriel J. Perez
+                        &copy; 2026 GJP Web Design &amp; Development.
                         All rights reserved.
                     </p>
                     <span class="footer-scripture">
