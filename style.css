@@ -4449,3 +4449,590 @@ button:focus-visible {
 #gjp-difference {
     scroll-margin-top: 100px;
 }
+
+/* ======================================== */
+/* GJP VISUAL IDENTITY                       */
+/* PERMANENT ARCHITECTURAL ENVIRONMENT       */
+/* ======================================== */
+
+.gjp-atmosphere {
+
+    /* Architectural Color Palette */
+
+    --atmosphere-midnight: #0C1118;
+    --atmosphere-navy: #182330;
+    --atmosphere-champagne: #C7AC7C;
+    --atmosphere-ivory: #F0ECE5;
+    --atmosphere-muted: #B4B9C0;
+
+    position: relative;
+    isolation: isolate;
+
+    background-color: var(--atmosphere-midnight);
+}
+
+
+/* ======================================== */
+/* PERMANENT BACKGROUND LAYER               */
+/* ======================================== */
+
+.site-atmosphere {
+
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(199, 172, 124, 0.12) 0%,
+            rgba(199, 172, 124, 0.035) 35%,
+            transparent 65%
+        ),
+        radial-gradient(
+            ellipse at bottom,
+            #182330 0%,
+            #0C1118 75%
+        );
+}
+
+
+/* ======================================== */
+/* PERMANENT ILLUMINATED PERSONAL SYMBOL    */
+/* ======================================== */
+
+.atmosphere-symbol {
+
+    display: block;
+
+    width: min(58vw, 720px);
+    height: min(76vh, 760px);
+
+    object-fit: contain;
+
+    opacity: 0.75;
+
+    filter:
+        drop-shadow(0 0 14px rgba(199, 172, 124, 0.22))
+        drop-shadow(0 0 45px rgba(199, 172, 124, 0.15));
+
+    pointer-events: none;
+    user-select: none;
+}
+
+
+/* ======================================== */
+/* CONTENT LAYERING                         */
+/* ======================================== */
+
+.gjp-atmosphere > .site-header {
+    position: relative;
+    z-index: 2;
+}
+
+.gjp-atmosphere > main {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ======================================== */
+/* CONTINUOUS ARCHITECTURAL SPACE           */
+/* ======================================== */
+
+.gjp-atmosphere main > section,
+.gjp-atmosphere .site-footer {
+
+    background: transparent;
+
+}
+
+.gjp-atmosphere .hero::before {
+    display: none;
+}
+
+
+/* ======================================== */
+/* HERO COMPOSITION                         */
+/* ======================================== */
+
+.gjp-atmosphere .hero {
+
+    min-height: calc(100svh - var(--header-height));
+
+}
+
+.gjp-atmosphere .hero-container {
+
+    grid-template-columns: minmax(0, 1fr);
+
+}
+
+.gjp-atmosphere .hero-content {
+
+    width: 100%;
+    max-width: 860px;
+
+}
+
+.gjp-atmosphere .hero-visual {
+    display: none;
+}
+
+
+/* ======================================== */
+/* ATMOSPHERIC SECTION HEADINGS             */
+/* ======================================== */
+
+.gjp-atmosphere :is(
+    .difference-intro h2,
+    .savings-intro h2,
+    .pricing-intro h2,
+    .pricing-note h3,
+    .catalog-intro h2,
+    .catalog-included-intro h3,
+    .catalog-cta h3,
+    .showcase-intro h3,
+    .work-intro h2,
+    .project-details h3,
+    .about-content h2,
+    .about-quote,
+    .about-content .about-closing,
+    .contact-intro h2,
+    .contact-info h3
+) {
+
+    color: var(--atmosphere-ivory);
+
+}
+
+
+/* ======================================== */
+/* CHAMPAGNE ACCENTS                        */
+/* ======================================== */
+
+.gjp-atmosphere :is(
+    .difference-intro h2 span,
+    .pricing-intro h2 span,
+    .catalog-intro h2 span,
+    .work-intro h2 span,
+    .contact-intro h2 span,
+    .about-subtitle,
+    .project-number,
+    .project-link,
+    .contact-label,
+    .contact-email,
+    .catalog-for-label,
+    .catalog-included-list li::before
+) {
+
+    color: var(--atmosphere-champagne);
+
+}
+
+.gjp-atmosphere :is(
+    .difference-intro,
+    .savings-intro,
+    .pricing-intro,
+    .catalog-intro,
+    .showcase-intro,
+    .work-intro,
+    .about-content
+) .section-eyebrow {
+
+    color: var(--atmosphere-champagne);
+
+}
+
+
+/* ======================================== */
+/* READABLE TEXT ON DARK BACKGROUND         */
+/* ======================================== */
+
+.gjp-atmosphere :is(
+    .difference-intro .section-description,
+    .savings-intro > p:last-child,
+    .savings-disclaimer,
+    .pricing-description,
+    .pricing-note p,
+    .catalog-description,
+    .catalog-included-intro p,
+    .catalog-included-list li,
+    .catalog-note,
+    .catalog-cta > p,
+    .showcase-intro > p:last-child,
+    .showcase-disclaimer,
+    .work-intro .section-description,
+    .project-description,
+    .contact-description,
+    .contact-info > p,
+    .contact-note
+) {
+
+    color: var(--atmosphere-muted);
+
+}
+
+.gjp-atmosphere
+.about-content > p:not(.section-eyebrow):not(.about-subtitle):not(.about-closing) {
+
+    color: var(--atmosphere-muted);
+
+}
+
+
+/* ======================================== */
+/* ARCHITECTURAL SECTION DIVIDERS           */
+/* ======================================== */
+
+.gjp-atmosphere :is(
+    .savings-section,
+    .catalog-included,
+    .catalog-showcase,
+    .catalog-cta,
+    .contact-method,
+    .contact
+) {
+
+    border-color: rgba(199, 172, 124, 0.15);
+
+}
+
+
+/* ======================================== */
+/* RESPONSIVE ATMOSPHERIC ENVIRONMENT       */
+/* ======================================== */
+
+@media (max-width: 768px) {
+
+    .atmosphere-symbol {
+
+        width: 80vw;
+        height: 60vh;
+
+        opacity: 0.45;
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .atmosphere-symbol {
+
+        width: 85vw;
+        height: 55vh;
+
+        opacity: 0.35;
+
+    }
+
+    .gjp-atmosphere .hero {
+
+        min-height: auto;
+
+    }
+
+}
+
+/* ======================================== */
+/* GJP ARCHITECTURAL GLASS DESIGN SYSTEM    */
+/* ======================================== */
+
+.gjp-atmosphere {
+
+    --glass-surface: rgba(24, 35, 48, 0.35);
+    --glass-surface-dark: rgba(12, 17, 24, 0.30);
+    --glass-border: rgba(199, 172, 124, 0.22);
+    --glass-border-hover: rgba(199, 172, 124, 0.55);
+
+}
+
+
+/* ======================================== */
+/* REMOVE SOLID SECTION BACKGROUNDS         */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .hero,
+    .website-value,
+    .gjp-difference,
+    .website-roi,
+    .pricing,
+    .catalog,
+    .catalog-showcase,
+    .services,
+    .featured-work,
+    .testimonials,
+    .about,
+    .contact,
+    .site-footer
+) {
+
+    background: transparent;
+
+}
+
+
+/* ======================================== */
+/* TRANSLUCENT CONTENT CARDS                */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .website-value-card,
+    .difference-card,
+    .service-card,
+    .testimonial-card,
+    .pricing-card,
+    .pricing-custom,
+    .catalog-card,
+    .catalog-step,
+    .showcase-card,
+    .website-roi-inputs,
+    .website-roi-results,
+    .contact-form,
+    .contact-promise,
+    .contact-success,
+    .project-visual
+) {
+
+    background: var(--glass-surface);
+
+    border: 1px solid var(--glass-border);
+
+    color: var(--atmosphere-ivory);
+
+    box-shadow: none;
+
+}
+
+
+/* Subtle Illuminated Borders */
+
+.gjp-atmosphere #home :is(
+    .website-value-card,
+    .difference-card,
+    .service-card,
+    .testimonial-card,
+    .pricing-card,
+    .catalog-card,
+    .catalog-step,
+    .showcase-card
+):hover {
+
+    border-color: var(--glass-border-hover);
+
+}
+
+
+/* ======================================== */
+/* CARD HEADINGS AND PRIMARY TEXT           */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .difference-card h3,
+    .pricing-card h3,
+    .pricing-card .pricing-price,
+    .showcase-card .pricing-price,
+    .catalog-card-typical h3,
+    .catalog-step h3,
+    .contact-form h3,
+    .contact-promise h4,
+    .contact-success h3,
+    .contact-success .success-signature
+) {
+
+    color: var(--atmosphere-ivory);
+
+}
+
+
+/* ======================================== */
+/* CARD SECONDARY TEXT                      */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .difference-card p,
+    .pricing-summary,
+    .pricing-starting,
+    .pricing-features li,
+    .catalog-card-typical li,
+    .catalog-step > p:last-child,
+    .showcase-description,
+    .contact-promise p,
+    .contact-success > p:not(.success-eyebrow),
+    .form-note
+) {
+
+    color: var(--atmosphere-muted);
+
+}
+
+
+/* ======================================== */
+/* ILLUMINATED ACCENT DETAILS               */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .difference-number,
+    .pricing-label,
+    .pricing-features li::before,
+    .pricing-price span,
+    .catalog-step-number,
+    .success-eyebrow
+) {
+
+    color: var(--atmosphere-champagne);
+
+}
+
+.gjp-atmosphere #home :is(
+    .pricing-link,
+    .success-home-link
+) {
+
+    color: var(--accent-blue-light);
+
+}
+
+
+/* ======================================== */
+/* WEBSITE SAVINGS CALCULATOR               */
+/* ======================================== */
+
+.gjp-atmosphere #home .savings-calculator {
+
+    background: var(--glass-surface);
+
+    border-color: var(--glass-border);
+
+    color: var(--atmosphere-ivory);
+
+}
+
+.gjp-atmosphere #home .savings-controls {
+
+    background: transparent;
+
+}
+
+.gjp-atmosphere #home .savings-results {
+
+    background: var(--glass-surface-dark);
+
+}
+
+.gjp-atmosphere #home :is(
+    .savings-controls h3,
+    .savings-field label,
+    .savings-input-wrapper input
+) {
+
+    color: var(--atmosphere-ivory);
+
+}
+
+.gjp-atmosphere #home :is(
+    .savings-field small,
+    .savings-input-wrapper span,
+    .savings-range-labels
+) {
+
+    color: var(--atmosphere-muted);
+
+}
+
+.gjp-atmosphere #home .savings-label-row output {
+
+    color: var(--atmosphere-champagne);
+
+}
+
+
+/* ======================================== */
+/* REVENUE CALCULATOR SURFACES              */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .website-roi-result,
+    .website-roi-number
+) {
+
+    background: var(--glass-surface-dark);
+
+    border-color: var(--glass-border);
+
+}
+
+
+/* ======================================== */
+/* CONTACT FORM AND CALCULATOR INPUTS       */
+/* ======================================== */
+
+.gjp-atmosphere #home :is(
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea,
+    .savings-field select,
+    .savings-input-wrapper
+) {
+
+    background: rgba(12, 17, 24, 0.55);
+
+    border-color: var(--glass-border);
+
+    color: var(--atmosphere-ivory);
+
+    color-scheme: dark;
+
+}
+
+.gjp-atmosphere #home .contact-form label {
+
+    color: var(--atmosphere-ivory);
+
+}
+
+.gjp-atmosphere #home :is(
+    .contact-form input,
+    .contact-form textarea
+)::placeholder {
+
+    color: #A5B1BF;
+
+}
+
+.gjp-atmosphere #home select option {
+
+    background-color: #182330;
+
+    color: #F0ECE5;
+
+}
+
+.gjp-atmosphere #home .contact-error {
+
+    color: #FF9D96;
+
+}
+
+
+/* ======================================== */
+/* PROJECT TECHNOLOGY LABELS                */
+/* ======================================== */
+
+.gjp-atmosphere #home .project-technologies span {
+
+    background: var(--glass-surface);
+
+    border: 1px solid var(--glass-border);
+
+    color: var(--atmosphere-muted);
+
+}
